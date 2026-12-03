@@ -1,0 +1,209 @@
+{
+  "layout": "PC",
+  "emitters": [
+    {
+      "columns": 0,
+      "rows": 0,
+      "frames": 9,
+      "animated": 0,
+      "flags": 1,
+      "type": 0,
+      "fields": 3,
+      "systemFields": 0,
+      "onDuration": "",
+      "image": "IMAGE_MELONPULT_PARTICLES",
+      "name": "",
+      "tracks": {
+        "SystemDuration": [
+          {
+            "time": 0,
+            "low": 50,
+            "high": 50,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "CrossFadeDuration": [],
+        "SpawnRate": [
+          {
+            "time": 0,
+            "low": 200,
+            "high": 200,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "SpawnMinActive": [],
+        "SpawnMaxActive": [],
+        "SpawnMaxLaunched": [
+          {
+            "time": 0,
+            "low": 15,
+            "high": 15,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "EmitterRadius": [
+          {
+            "time": 0,
+            "low": 5,
+            "high": 30,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "EmitterOffsetX": [],
+        "EmitterOffsetY": [],
+        "EmitterBoxX": [],
+        "EmitterBoxY": [],
+        "EmitterPath": [],
+        "EmitterSkewX": [],
+        "EmitterSkewY": [],
+        "ParticleDuration": [
+          {
+            "time": 0,
+            "low": 50,
+            "high": 50,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "SystemRed": [],
+        "SystemGreen": [],
+        "SystemBlue": [],
+        "SystemAlpha": [
+          {
+            "time": 0.7999999523162842,
+            "low": 1,
+            "high": 1,
+            "curve": 1,
+            "distribution": 1
+          },
+          {
+            "time": 1,
+            "low": 0,
+            "high": 0,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "SystemBrightness": [],
+        "LaunchSpeed": [
+          {
+            "time": 0,
+            "low": 100,
+            "high": 200,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "LaunchAngle": [],
+        "ParticleRed": [],
+        "ParticleGreen": [],
+        "ParticleBlue": [],
+        "ParticleAlpha": [],
+        "ParticleBrightness": [],
+        "ParticleSpinAngle": [],
+        "ParticleSpinSpeed": [
+          {
+            "time": 0,
+            "low": -1120,
+            "high": 1120,
+            "curve": 1,
+            "distribution": 1
+          },
+          {
+            "time": 1,
+            "low": -300,
+            "high": 300,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "ParticleScale": [],
+        "ParticleStretch": [],
+        "CollisionReflect": [],
+        "CollisionSpin": [],
+        "ClipTop": [],
+        "ClipBottom": [],
+        "ClipLeft": [],
+        "ClipRight": [],
+        "AnimationRate": []
+      },
+      "field": [
+        {
+          "type": 1,
+          "x": [
+            {
+              "time": 0,
+              "low": 0.029999999329447746,
+              "high": 0.029999999329447746,
+              "curve": 1,
+              "distribution": 1
+            }
+          ],
+          "y": [
+            {
+              "time": 0,
+              "low": 0.029999999329447746,
+              "high": 0.029999999329447746,
+              "curve": 1,
+              "distribution": 1
+            }
+          ]
+        },
+        {
+          "type": 2,
+          "x": [],
+          "y": [
+            {
+              "time": 0,
+              "low": 5,
+              "high": 5,
+              "curve": 1,
+              "distribution": 1
+            }
+          ]
+        },
+        {
+          "type": 6,
+          "x": [
+            {
+              "time": 0,
+              "low": 0,
+              "high": 0,
+              "curve": 1,
+              "distribution": 1
+            },
+            {
+              "time": 1,
+              "low": 20,
+              "high": 20,
+              "curve": 1,
+              "distribution": 1
+            }
+          ],
+          "y": [
+            {
+              "time": 0,
+              "low": 0,
+              "high": 0,
+              "curve": 1,
+              "distribution": 1
+            },
+            {
+              "time": 1,
+              "low": 10,
+              "high": 10,
+              "curve": 1,
+              "distribution": 1
+            }
+          ]
+        }
+      ],
+      "systemField": []
+    }
+  ],
+  "bytesRead": 993
+}

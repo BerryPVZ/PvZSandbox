@@ -1,0 +1,173 @@
+{
+  "layout": "PC",
+  "emitters": [
+    {
+      "columns": 0,
+      "rows": 0,
+      "frames": 3,
+      "animated": 0,
+      "flags": 1,
+      "type": 0,
+      "fields": 2,
+      "systemFields": 0,
+      "onDuration": "",
+      "image": "IMAGE_STAR_PARTICLES",
+      "name": "StarSplatBits",
+      "tracks": {
+        "SystemDuration": [],
+        "CrossFadeDuration": [],
+        "SpawnRate": [],
+        "SpawnMinActive": [
+          {
+            "time": 0,
+            "low": 6,
+            "high": 10,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "SpawnMaxActive": [],
+        "SpawnMaxLaunched": [],
+        "EmitterRadius": [
+          {
+            "time": 0,
+            "low": 0,
+            "high": 20,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "EmitterOffsetX": [],
+        "EmitterOffsetY": [],
+        "EmitterBoxX": [],
+        "EmitterBoxY": [],
+        "EmitterPath": [],
+        "EmitterSkewX": [],
+        "EmitterSkewY": [],
+        "ParticleDuration": [
+          {
+            "time": 0,
+            "low": 30,
+            "high": 30,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "SystemRed": [],
+        "SystemGreen": [],
+        "SystemBlue": [],
+        "SystemAlpha": [],
+        "SystemBrightness": [],
+        "LaunchSpeed": [
+          {
+            "time": 0,
+            "low": 150,
+            "high": 150,
+            "curve": 1,
+            "distribution": 0
+          }
+        ],
+        "LaunchAngle": [],
+        "ParticleRed": [],
+        "ParticleGreen": [],
+        "ParticleBlue": [],
+        "ParticleAlpha": [
+          {
+            "time": 0.7999999523162842,
+            "low": 1,
+            "high": 1,
+            "curve": 1,
+            "distribution": 1
+          },
+          {
+            "time": 1,
+            "low": 0,
+            "high": 0,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "ParticleBrightness": [],
+        "ParticleSpinAngle": [],
+        "ParticleSpinSpeed": [
+          {
+            "time": 0,
+            "low": -200,
+            "high": 200,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "ParticleScale": [
+          {
+            "time": 0,
+            "low": 0.800000011920929,
+            "high": 1.2000000476837158,
+            "curve": 1,
+            "distribution": 1
+          }
+        ],
+        "ParticleStretch": [],
+        "CollisionReflect": [],
+        "CollisionSpin": [],
+        "ClipTop": [],
+        "ClipBottom": [],
+        "ClipLeft": [],
+        "ClipRight": [],
+        "AnimationRate": []
+      },
+      "field": [
+        {
+          "type": 1,
+          "x": [
+            {
+              "time": 0.3999999761581421,
+              "low": 0,
+              "high": 0,
+              "curve": 1,
+              "distribution": 1
+            },
+            {
+              "time": 1,
+              "low": 0.10000000149011612,
+              "high": 0.10000000149011612,
+              "curve": 1,
+              "distribution": 1
+            }
+          ],
+          "y": [
+            {
+              "time": 0.3999999761581421,
+              "low": 0,
+              "high": 0,
+              "curve": 1,
+              "distribution": 1
+            },
+            {
+              "time": 1,
+              "low": 0.10000000149011612,
+              "high": 0.10000000149011612,
+              "curve": 1,
+              "distribution": 1
+            }
+          ]
+        },
+        {
+          "type": 2,
+          "x": [],
+          "y": [
+            {
+              "time": 0,
+              "low": 10,
+              "high": 10,
+              "curve": 1,
+              "distribution": 1
+            }
+          ]
+        }
+      ],
+      "systemField": []
+    }
+  ],
+  "bytesRead": 893
+}
